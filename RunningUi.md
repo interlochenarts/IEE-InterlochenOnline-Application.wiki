@@ -5,7 +5,7 @@
 #### Follow the directions in the "README" file to build and compress the Angular UI
 * `ng build --configuration production --aot --output-hashing=none` runs the build
 * `./compressBuild.sh` compresses the build
-* The compressed UI is printed here: `/Users/'you'/IdeaProjects/IEE-InterlochenOnline-Application/Salesforce/src/staticresources/IEE_IO_Application_Angular.resource`
+* The compressed UI is printed here: `/Users/{you}/IdeaProjects/IEE-InterlochenOnline-Application/Salesforce/src/staticresources/IEE_IO_Application_Angular.resource`
 
 ### Run the UI
 * Login to salesforce
